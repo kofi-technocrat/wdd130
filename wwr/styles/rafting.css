@@ -1,7 +1,7 @@
 :root {
-    --primary-color: #f4ecff;
+    --primary-color: #ffffff;
     --secondary-color: #7400c2;
-    --accent1-color: #fbad05;
+    --accent1-color: #000000;
     --header-font: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     --body-font: Arial, Helvetica, sans-serif;
 }
@@ -14,13 +14,13 @@
 
 body {
     font-family: var(--body-font);
-    color: var(--secondary-color)
+    color: var(--accent1-color)
 }
 
 header,
 footer {
-    background-color: var(--primary-color);
-    color: var(--secondary-color);
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
 }
 
 header,
@@ -34,7 +34,7 @@ footer {
 h1,
 h2 {
     font-family: var(--header-font);
-    color: var(--accent1-color);
+    color: var(--secondary-color);
 }
 
 header {
@@ -56,7 +56,7 @@ header nav {
 }
 
 .nav-link {
-    color: var(--secondary-color);
+    color: var(--primary-color);
     text-decoration: none;
     font-weight: 600;
 }
@@ -87,7 +87,7 @@ header nav {
     position: absolute;
     text-align: justify;
     background-color: var(--primary-color);
-    color: var(--secondary-color);
+    color: var(--accent1-color);
     align-items: center;
     padding: 1rem 2rem;
 }
