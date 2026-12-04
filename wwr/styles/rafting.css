@@ -354,6 +354,9 @@ button {
 
 .trips figure {
     width: 100%;
+}
+
+.trip {
     box-shadow: 0 0 1rem var(--secondary-color);
 }
 
@@ -404,4 +407,3 @@ th {
 td {
     border: 1px solid var(--accent1-color);
 }
-
