@@ -1,6 +1,6 @@
 :root {
     --primary-color: #ffffff;
-    --secondary-color: #008844;
+    --secondary-color: #186600;
     --accent1-color: #000000;
     --header-font: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     --body-font: Arial, Helvetica, sans-serif;
@@ -55,7 +55,8 @@ header nav {
     justify-content: space-evenly;
 }
 
-.nav-link {
+.nav-link,
+.nav-link:visited {
     color: var(--primary-color);
     text-decoration: none;
     font-weight: 600;
@@ -293,7 +294,6 @@ button {
     text-align: center;
     border-radius: 2rem;
     box-shadow: 0 0 5px var(--accent1-color);
-
 }
 
 .purpose {
@@ -367,6 +367,7 @@ button {
 
 .trip {
     box-shadow: 0 0 1rem var(--secondary-color);
+    padding-bottom: 1rem;
 }
 
 .trips figcaption,
