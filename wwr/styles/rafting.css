@@ -1,6 +1,6 @@
 :root {
     --primary-color: #ffffff;
-    --secondary-color: #0b854e;
+    --secondary-color: #008844;
     --accent1-color: #000000;
     --header-font: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     --body-font: Arial, Helvetica, sans-serif;
@@ -21,6 +21,7 @@ header,
 footer {
     background-color: var(--secondary-color);
     color: var(--primary-color);
+    padding: 1rem;
 }
 
 header,
@@ -28,7 +29,6 @@ main,
 footer {
     width: 900px;
     margin: 0 auto;
-    padding: 1rem;
 }
 
 h1,
@@ -96,11 +96,19 @@ header nav {
 
 .hero article {
     position: absolute;
+    top: 4rem;
     text-align: justify;
-    background-color: var(--primary-color);
-    color: var(--accent1-color);
+    color: var(--primary-color);
     align-items: center;
     padding: 1rem 2rem;
+    justify-content: center;
+}
+
+.hero article h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    width: 100%;
+    text-align: center;
 }
 
 .hero article img {
@@ -109,6 +117,7 @@ header nav {
     box-shadow: 0 0 5px var(--primary-color);
     margin-left: 1rem;
     float: right;
+    margin-top: -1rem;
 }
 
 .history,
